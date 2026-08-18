@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and fill in your real values.
+# terraform.tfvars is gitignored and should NEVER be committed.
+
+slack_webhook_url = "https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+aws_region         = "us-east-1"
+project_name       = "cost-optimizer"
+environment        = "dev"

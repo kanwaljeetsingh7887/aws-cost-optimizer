@@ -1,0 +1,19 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+crash.log
+
+# Lambda packaging
+lambda_functions/**/*.zip
+lambda_functions/**/__pycache__/
+
+# Environment secrets
+.env
+*.pem
+response.json
+notifier-response.json
+test-response.json
